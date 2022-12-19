@@ -14,4 +14,11 @@ The decomposition is presented as a [Mind Map](https://github.com/olgagantvorg/p
 * Functional
 * Security 
 * GUI testing
+***
+## [Test cases examples](https://github.com/olgagantvorg/project/wiki/Test-Cases)
 
+***
+## [Check list example](https://github.com/olgagantvorg/project/wiki/Check-list)
+
+***
+## [Example of bug reports](https://github.com/olgagantvorg/project/wiki/Bug-reports)
